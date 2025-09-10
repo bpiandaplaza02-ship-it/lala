@@ -1,0 +1,25 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="r2$b/J?;Xr}nI$SX@@Ii" x="0" y="0"><statement name="HANDLER"><block type="device_print_message" id="?i}f).l[%f3*-Jx,GOF~"><value name="text"><shadow type="text" id="6!=uLa|Tc-m[`*H,|Sk$"><field name="TEXT">MUJERES ENPODERADAS</field></shadow></value><next><block type="device_pause" id="QC1K]9z1KjqRd~$cUi8^"><value name="pause"><shadow type="timePicker" id="6zn*Mt+kL!woKxWD)+T,"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id=":f8ngpP6}^|6G*uH8.gC"><field name="LEDS">`
+        . # # . . 
+        # . # . . 
+        . . # . . 
+        . . # . . 
+        . . # . .
+        `</field><next><block type="basic_show_icon" id="O]!zptH-wYB@wzx0]9|}"><field name="i">IconNames.EighthNote</field><next><block type="device_pause" id="fjU-1,tqIRT`ih0bqFqR"><value name="pause"><shadow type="timePicker" id="IXF]%G`)6L7{;[CfR6CH"><field name="ms">1000</field></shadow></value><next><block type="device_print_message" id="0@^3^qv7!b~F[.@Hl@Bx"><value name="text"><shadow type="text" id="OYW$u`s*^a4{D6/KWfU9"><field name="TEXT">CLAUDIA RIVERA</field></shadow></value><next><block type="device_pause" id="_D9OA6R[PTo_%?m}/hl$"><value name="pause"><shadow type="timePicker" id="M9yqR+%=40_y?m{8(qy0"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id="Yl:-W-ygU,Xl~Jsf5!r@"><field name="LEDS">`
+        . # # # . 
+        # . . # . 
+        . . # . . 
+        . # . . . 
+        # # # # .
+        `</field><next><block type="basic_show_icon" id="c;3tUqd)HqDy1fjKX7DM"><field name="i">IconNames.Sword</field><next><block type="device_pause" id="4=#-9YD:KrN8n5@i7szi"><value name="pause"><shadow type="timePicker" id="UIn(}^iSXhF3rs36`lVx"><field name="ms">1000</field></shadow></value><next><block type="device_print_message" id="|xf}sL]k)xWJu5X*Yl[M"><value name="text"><shadow type="text" id="2z2JmMQuRYVvJ!(R|GRM"><field name="TEXT">LILIA EUCARIS </field></shadow></value><next><block type="device_pause" id="#*3|=TtaX|LcaidJj^%L"><value name="pause"><shadow type="timePicker" id="j8}YNJ-5e1@(lr};(B~F"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id="z]mvHo0p]av*J%eH?Ude"><field name="LEDS">`
+        . # # # . 
+        . . . . # 
+        . . # # . 
+        . . . . # 
+        . # # # .
+        `</field><next><block type="basic_show_icon" id="HI^9=KlS7C8`Ds?fxXiv"><field name="i">IconNames.EighthNote</field><next><block type="device_pause" id="Lr-|f782mP:Mdx`=pFh;"><value name="pause"><shadow type="timePicker" id="aj-(,H/1zkQfg)MPI-~3"><field name="ms">1000</field></shadow></value><next><block type="device_print_message" id="IR[+l_?`9S8VvSA1OH;{"><value name="text"><shadow type="text" id="GA4$HdJolO(ZJU9a4rTy"><field name="TEXT">CLAUDIA RIVERA</field></shadow></value><next><block type="device_pause" id="?)24Nzsk:1}v7ve)d|Sz"><value name="pause"><shadow type="timePicker" id="`g4TfJpcJhQ2UVS{*R5A"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id="E;^do@rd6V(yV`TiFKV8"><field name="LEDS">`
+        . . # # . 
+        . # . # . 
+        # # # # # 
+        . . . # . 
+        . . . # .
+        `</field><next><block type="basic_show_icon" id="[k#iPfu~PCRGAYJoO}dZ"><field name="i">IconNames.Sword</field><next><block type="device_pause" id="nGV.69*QCt8ixDN[11~h"><value name="pause"><shadow type="timePicker" id="]=JFvw,grU!|BKm_6QT0"><field name="ms">1000</field></shadow></value><next><block type="device_print_message" id="yPj`LYC1Pz[E1EExg*@o"><value name="text"><shadow type="text" id="?y._vTTAoS7@E05XX0Cn"><field name="TEXT">LILIA EUCARIS </field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
